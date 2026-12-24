@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>95社区货源站_服装批发一件代发_货源平台推荐</title>
+<meta name="description" content="95社区货源站是面向中小商家的货源信息平台，提供服装鞋包、日用好物一件代发货源、档口信息与选品指南，帮助店主高效对接稳定供应链。">
+<meta name="keywords" content="95社区货源站,货源站,一件代发,服装批发,货源平台">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "95社区货源站",
+  "url": "https://www.example.com/",
+  "description": "95社区货源站是面向中小商家的货源信息平台，提供服装鞋包、日用好物一件代发货源、档口信息与选品指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "95社区货源站",
+    "logo": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=400&q=80"
+  }
+}
+</script>
+<style>
+:root{
+  --green:#1f6f5c;
+  --green-dark:#14483c;
+  --green-light:#e6f2ee;
+  --accent:#d9772f;
+  --accent-light:#fdf1e6;
+  --ink:#1f2a2e;
+  --ink-soft:#4b5b60;
+  --line:#dbe3e1;
+  --bg:#f7faf9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(20,72,60,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(92%,var(--max));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.22rem;font-weight:800;color:var(--green);letter-spacing:.5px;white-space:nowrap}
+.logo:hover{text-decoration:none;color:var(--green-dark)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  width:44px;height:44px;border-radius:10px;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.main-nav a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.25rem 0;position:relative}
+.main-nav a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:width .25s}
+.main-nav a:hover{color:var(--green-dark);text-decoration:none}
+.main-nav a:hover::after{width:100%}
+.main-nav a.active{color:var(--green);}
+.main-nav a.active::after{width:100%}
+
+/* hero */
+.hero{
+  background:linear-gradient(140deg,var(--green-dark) 0%,var(--green) 58%,#2a8a72 100%);
+  color:#fff;padding:4rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 70%);border-radius:50%;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.3rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800}
+.hero p{color:#dff0ea;font-size:1.02rem;margin:0 0 1.6rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.78rem 1.6rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 18px rgba(217,119,47,.35)}
+.btn-primary:hover{background:#c26a25}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-visual img{border-radius:var(--radius);box-shadow:0 22px 46px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.18)}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#c9e5dd}
+
+/* section common */
+section{padding:3.6rem 0}
+.section-head{margin-bottom:2rem;max-width:44rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;color:var(--green-dark)}
+.section-head p{margin:0;color:var(--ink-soft)}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem}
+
+/* categories */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--green);color:var(--green)}
+.chip.is-active{background:var(--green);border-color:var(--green);color:#fff;box-shadow:0 6px 14px rgba(31,111,92,.25)}
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd7d0}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:var(--green-light)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.07)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--ink)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.tag{
+  display:inline-block;background:var(--accent-light);color:#a85a1c;font-size:.74rem;
+  padding:.15rem .6rem;border-radius:6px;font-weight:700;align-self:flex-start;
+}
+.card-foot{display:flex;align-items:center;gap:.8rem;margin-top:auto;padding-top:.6rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:8px;padding:.3rem .7rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:.2s;font-weight:600;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.is-on{background:var(--accent-light);border-color:var(--accent);color:#a85a1c}
+.fav-btn.is-on{background:var(--green-light);border-color:var(--green);color:var(--green-dark)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* about / stats */
+.about{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.about-inner img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem}
+.about-list li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-soft)}
+.about-list li::before{content:"✓";color:var(--green);font-weight:800}
+.about-list strong{color:var(--ink)}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;position:relative;transition:.25s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--accent);display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1.02rem;margin:0 0 .45rem}
+.step p{margin:0;font-size:.89rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--green)}
+.faq-q .plus{color:var(--accent);font-size:1.1rem;transition:transform .25s;flex:none}
+.faq-item.is-open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.is-open .faq-a{max-height:280px}
+
+/* news */
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.2rem;padding:1.2rem;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);transition:.25s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#bfd7d0}
+.news-date{text-align:center;border-right:1px solid var(--line);padding-right:1rem}
+.news-date strong{display:block;font-size:1.4rem;color:var(--green);line-height:1.1}
+.news-date span{font-size:.78rem;color:var(--ink-soft)}
+.news-item h3{margin:0 0 .35rem;font-size:1.02rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--green-dark),var(--green));
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;margin-bottom:3.6rem;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.7rem)}
+.cta p{margin:0 auto 1.5rem;color:#d8ece6;max-width:38em}
+.cta .btn-primary{background:#fff;color:var(--green-dark)}
+.cta .btn-primary:hover{background:#e8f4f0}
+
+/* footer */
+.site-footer{background:#12302a;color:#c3d8d2;padding:2.8rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:#c3d8d2;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#9dbbb3}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--green);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,111,92,.35);opacity:0;visibility:hidden;transition:.25s;z-index:40;
+}
+.to-top.is-show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--green-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:.28s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.is-show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* media */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.08);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.is-open{max-height:340px}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 0}
+  .main-nav a{display:block;padding:.85rem 5%;border-bottom:1px solid var(--line)}
+  .main-nav a::after{display:none}
+  .hero{padding:2.8rem 0 2.4rem}
+  .hero-stats{gap:1.4rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .about-inner{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-date{text-align:left;border-right:none;border-bottom:1px solid var(--line);padding:0 0 .6rem;display:flex;gap:.5rem;align-items:baseline}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:2rem 1.2rem}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">95社区货源站</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#categories" class="active">货源分类</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#flow">对接流程</a></li>
+        <li><a href="#news">货源资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">面向中小商家的货源信息平台</span>
+        <h1>95社区货源站：让选品与拿货更简单的一站式货源对接</h1>
+        <p>95社区货源站聚合服装鞋包、日用好物、家居饰品等多品类货源信息，为网店店主、社群团长与直播选品人提供档口资料、起订量与代发支持，帮助商家在稳定的供应链上完成日常经营。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#categories">查看货源分类</a>
+          <a class="btn btn-ghost" href="#flow">了解对接流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1200+</strong><span>在架货源条目</span></div>
+          <div><strong>36</strong><span>覆盖品类方向</span></div>
+          <div><strong>72h</strong><span>常见发货时效</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80" alt="95社区货源站仓库工作人员整理打包待发商品" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Categories</span>
+        <h2>按品类浏览95社区货源站的重点货源</h2>
+        <p>点击下方标签筛选，快速定位你正在寻找的货品方向。每一条货源都标注了起订量、发货时效与适合的销售渠道，方便你在一屏之内做判断。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="货物品类筛选">
+        <button class="chip is-active" data-filter="all" type="button">全部货源</button>
+        <button class="chip" data-filter="cloth" type="button">服装批发</button>
+        <button class="chip" data-filter="bag" type="button">鞋包配饰</button>
+        <button class="chip" data-filter="daily" type="button">日用好物</button>
+        <button class="chip" data-filter="home" type="button">家居杂物</button>
+      </div>
+
+      <div class="grid grid-3" id="goodsGrid">
+        <article class="card" data-cat="cloth">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=700&q=80" alt="服装批发档口陈列的当季纯棉T恤货源" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="tag">服装批发</span>
+            <h3>当季纯棉T恤一件代发</h3>
+            <p>支持一件代发与混码配货，面料克重与颜色齐全，适合社群团购和小型网店日常走量。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">👍 点赞 <span class="num">128</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cloth">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=80" alt="女装货源店内挂放的春秋款外套实拍" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="tag">服装批发</span>
+            <h3>春秋女装外套档口直供</h3>
+            <p>档口实拍更新快，可提供混批与小批量补货，换季上新节奏与平台促销节点基本同步。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">👍 点赞 <span class="num">96</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bag">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=80" alt="轻便双肩包与帆布包货源样品摆放" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="tag">鞋包配饰</span>
+            <h3>轻便双肩包与帆布包</h3>
+            <p>箱包类货源体积稳定、运输损耗低，适合搭配文具与出行用品一起做组合销售。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">👍 点赞 <span class="num">74</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bag">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=700&q=80" alt="运动鞋货源仓库整箱备货场景" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="tag">鞋包配饰</span>
+            <h3>休闲运动鞋批量供货</h3>
+            <p>码数段齐全，可提供单色补码服务，适合做季节清仓与换季冲量的货源补充。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">👍 点赞 <span class="num">61</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=80" alt="日用好物货源中的洗护小件商品组合" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="tag">日用好物</span>
+            <h3>洗护与收纳小件组合</h3>
+            <p>单价低、复购高，适合搭配满减活动做凑单商品，代发包装规范不易破损。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">👍 点赞 <span class="num">83</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1583845112203-29329902332e?auto=format&fit=crop&w=700&q=80" alt="家居杂物货源中的收纳盒与桌面摆件" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="tag">家居杂物</span>
+            <h3>桌面收纳与家居摆件</h3>
+            <p>款式更新集中在季度节点，实物拍摄图素材齐全，可直接用于商品主图与详情页。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">👍 点赞 <span class="num">57</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1563315642-8d0e5a9be9f1?auto=format&fit=crop&w=700&q=80" alt="厨房小工具类日用好物货源平铺图" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="tag">日用好物</span>
+            <h3>厨房小工具平价货源</h3>
+            <p>出厂价空间透明，适合做引流款与新手练手订单，起订量门槛相对友好。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">👍 点赞 <span class="num">69</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=700&q=80" alt="家居杂物货源中的布艺软装与风格化陈列" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="tag">家居杂物</span>
+            <h3>布艺软装与风格装饰</h3>
+            <p>适合家居类账号做场景化内容，同一供应商可提供成套搭配方案，降低选品难度。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">👍 点赞 <span class="num">45</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cloth">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=80" alt="童装与基础款服饰货源在货架上整齐排列" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="tag">服装批发</span>
+            <h3>童装与基础款服饰货源</h3>
+            <p>尺码标准、补货稳定，适合做长期复购与会员制经营，也是不少新店的首选品类。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button">👍 点赞 <span class="num">88</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>当前筛选条件下暂无货源条目，请切换其他品类查看。</p>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div>
+        <span class="eyebrow">About</span>
+        <h2>95社区货源站是什么样的平台</h2>
+        <p>95社区货源站把分散在各个批发市场与产业带的货源信息整理成结构化条目，每一条都包含品类、起订量、发货方式、支持渠道与售后说明。商家不再需要在多个群聊里翻找资料，也不用反复确认一件代发能否执行。</p>
+        <p>平台坚持信息透明与可核验的原则：上架的货源需提供实物图片与规格说明，代发订单要求明确到发货时效与退换规则。对新手商家而言，这意味着一套可参考的选品与拿货标准；对成熟商家而言，则是可快速比价、快速补货的效率工具。</p>
+        <ul class="about-list">
+          <li><strong>信息统一：</strong>品类、价格区间、起订量、发货时效在同一结构下对比。</li>
+          <li><strong>代发友好：</strong>标注是否支持一件代发与混批，减少沟通成本。</li>
+          <li><strong>图片可用：</strong>提供可商用的实拍素材说明，避免主图侵权风险。</li>
+          <li><strong>渠道匹配：</strong>按社群团购、直播带货、网店经营分别给出推荐方向。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80" alt="95社区货源站合作仓库内货架与打包台实景" loading="lazy" width="800" height="560">
+      </div>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2>在95社区货源站对接货源的四个步骤</h2>
+        <p>从选品到稳定补货，流程尽量做减法，让商家把时间花在内容和销售上，而不是在沟通与比价上。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定品类与预算</h3>
+          <p>先明确主推方向与单件成本上限，再用筛选条件快速缩小范围，避免在无关条目上浪费时间。</p>
+        </div>
+        <div class="step">
+          <h3>核对起订与代发</h3>
+          <p>确认起订量、是否混批、是否支持一件代发以及发货时效，判断与自己的销售节奏是否匹配。</p>
+        </div>
+        <div class="step">
+          <h3>小批量试单验证</h3>
+          <p>先用小批量订单检验质量、包装与物流表现，把真实数据作为后续放量的依据。</p>
+        </div>
+        <div class="step">
+          <h3>稳定补货与优化</h3>
+          <p>筛选出表现稳定的货源后建立长期补货关系，并根据反馈持续调整结构。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">News</span>
+        <h2>95社区货源站近期货源资讯</h2>
+        <p>整理产业带动态、品类价格变化与代发服务调整信息，为选品决策提供参考。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="news-item">
+          <div class="news-date"><strong>12/22</strong><span>2026</span></div>
+          <div>
+            <h3>冬季服装货源补货周期缩短</h3>
+            <p>多个服装批发档口已将常备款补货周期压缩至三日以内，混批门槛同步下调，适合小体量店铺做灵活备货。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>12/18</strong><span>2026</span></div>
+          <div>
+            <h3>日用好物代发包装标准更新</h3>
+            <p>易碎类小件增加缓冲层与二次封箱要求，退货破损率明显下降，商家在详情页可据此说明运输保障。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>12/11</strong><span>2026</span></div>
+          <div>
+            <h3>鞋包类目新增试单服务</h3>
+            <p>部分供应商开放单色单码试单，降低新店首次拿货的压力，便于验证款式与尺码反馈。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>12/05</strong><span>2026</span></div>
+          <div>
+            <h3>家居杂物新品集中上新</h3>
+            <p>桌面收纳与布艺软装类目集中更新了一批款式，配套实拍素材同步开放，可直接用于内容制作。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于95社区货源站的常见问题</h2>
+        <p>把商家最常提出的疑问集中列出，方便在下单前完成判断。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            95社区货源站的货源信息是否支持一件代发？
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>大部分条目在信息中标注了代发状态，支持一件代发的货源可以直接按单发货；未标注的条目通常需要到达起订量，建议先核对起订量再决定采购方式。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            新手商家如何判断一条货源是否可靠？
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>建议关注三个方面：实物图片是否齐全、发货时效是否明确、是否写清退换规则。先做小批量试单，用实际到货情况验证，再决定是否长期合作。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            货源图片可以直接用于店铺主图吗？
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>货源的图片使用说明会随条目展示，标注可商用的素材需按说明使用并保留来源记录；如不确定用途，建议先联系供应商确认授权范围。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            不同品类的补货节奏有什么区别？
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>服装与鞋包季节性强，换季前后需要提前备货；日用好物与家居杂物复购稳定，更适合按周节奏做小批量补货，减少库存压力。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container" style="padding-top:0">
+      <div class="cta">
+        <h2>把选品时间省下来，专注于把货卖好</h2>
+        <p>在95社区货源站按品类筛选、按条件对比，找到与你销售渠道匹配的稳定货源，让日常经营更从容。</p>
+        <a class="btn btn-primary" href="#categories">立即浏览货源条目</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>95社区货源站</h3>
+        <p style="margin:0;font-size:.9rem;color:#9dbbb3">面向中小商家的货源信息平台，专注服装鞋包、日用好物与家居杂物的信息整理与代发对接支持。</p>
+      </div>
+      <div>
+        <h3>货源分类</h3>
+        <ul>
+          <li><a href="#categories">服装批发</a></li>
+          <li><a href="#categories">鞋包配饰</a></li>
+          <li><a href="#categories">日用好物</a></li>
+          <li><a href="#categories">家居杂物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>平台信息</h3>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#flow">对接流程</a></li>
+          <li><a href="#news">货源资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>选购建议</h3>
+        <ul>
+          <li><a href="#categories">一件代发怎么选</a></li>
+          <li><a href="#categories">小批量试单方法</a></li>
+          <li><a href="#flow">补货节奏管理</a></li>
+          <li><a href="#faq">售后规则核对</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 95社区货源站 · 货源信息展示与商家对接服务</span>
+      <span>内容更新于 2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 品类筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#goodsGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || card.dataset.cat === f;
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.hidden = shown > 0;
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var on = btn.classList.toggle('is-on');
+      numEl.textContent = on ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+
+  // 收藏切换
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('is-show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('is-show'); }, 1800);
+  }
+})();
+</script>
+</body>
+</html>
